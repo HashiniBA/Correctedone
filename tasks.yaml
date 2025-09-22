@@ -1,0 +1,19 @@
+bug_collection_task:
+  description: "Collect all open bug issues from Jira project with complete metadata"
+  expected_output: "Comprehensive list of bugs with priority, severity, assignee, reporter, creation date, labels, components, and descriptions in clear text format"
+  output_file: "bug_intelligence_output.txt"
+
+context_enrichment_task:
+  description: "Enrich collected bug data with related context from linked issues, dependencies, and business impact analysis"
+  expected_output: "Enhanced bug context with related issues, dependencies, and business impact analysis in human-readable format"
+  output_file: "context_analysis_output.txt"
+
+code_analysis_task:
+  description: "Perform forensic analysis of GitHub codebase to identify root causes and generate actionable solutions for each bug. Must use generate_bug_solution tool and include its complete output in final answer."
+  expected_output: "Technical root cause analysis with specific code fixes, implementation steps, verification tests, and complete generate_bug_solution tool output"
+  output_file: "code_forensics_output.txt"
+
+reporting_task:
+  description: "Generate comprehensive strategic bug resolution handbook with executive-level clarity"
+  expected_output: "Strategic resolution plan with problem identification, root cause analysis, detailed solution steps, implementation timeline, and prevention measures"
+  output_file: "strategic_reporting_output.txt"
